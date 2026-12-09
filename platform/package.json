@@ -1,0 +1,18 @@
+{
+  "name": "andek-platform",
+  "version": "1.0.0",
+  "private": true,
+  "description": "عندك — Andek: Enterprise-grade hyperlocal marketplace & delivery platform for Algeria",
+  "type": "module",
+  "scripts": {
+    "test": "node --test tests/platform.test.mjs",
+    "check": "node --check src/services/DispatchEngine.js && node --check src/services/WalletService.js && node --check src/security/validate.js && node --check src/data/DataLayer.js",
+    "db:push": "supabase db push",
+    "db:reset": "supabase db reset",
+    "deploy:functions": "supabase functions deploy dispatch track-order wallet-ops"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.45.0"
+  },
+  "engines": { "node": ">=20" }
+}
