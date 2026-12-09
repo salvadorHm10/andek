@@ -4,6 +4,9 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>عندك — Andek | سوق حيّك، كل شيء قريب منك</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<link rel="icon" href="icons/icon-192.png" type="image/png">
 <meta name="theme-color" content="#6D4AFF">
 <meta name="description" content="عندك — Andek: سوق حيّك الجزائري. اكتشف أقرب المحلات والمنتجات من حولك، اطلب بالدفع عند الاستلام أو استلم من المحل، وكل طلبية يُشعَر بها أقرب موصّل.">
 <meta property="og:title" content="عندك — Andek | سوق حيّك الجزائري">
@@ -2478,5 +2481,8 @@ function setLang(l){
 </script>
 
 <div id="printArea"></div>
+<script>
+if ("serviceWorker" in navigator) { window.addEventListener("load", () => { navigator.serviceWorker.register("./sw.js").catch(() => {}); }); }
+</script>
 </body>
 </html>
