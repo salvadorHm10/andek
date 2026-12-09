@@ -5,10 +5,14 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>عندك — Andek | سوق حيّك، كل شيء قريب منك</title>
 <meta name="theme-color" content="#6D4AFF">
-<meta name="description" content="عندك — Andek: سوق حيّك الجزائري. اكتشف أقرب المحلات والمنتجات من حولك، اطلب بالدفع عند الاستلام أو استلم من المحل، وكل طلبية تروح لأقرب موصّل.">
+<meta name="description" content="عندك — Andek: سوق حيّك الجزائري. اكتشف أقرب المحلات والمنتجات من حولك، اطلب بالدفع عند الاستلام أو استلم من المحل، وكل طلبية يُشعَر بها أقرب موصّل.">
 <meta property="og:title" content="عندك — Andek | سوق حيّك الجزائري">
 <meta property="og:description" content="محلات حيّك القريبة، طلبات بالدفع عند الاستلام، وتوصيل مع أقرب موصّل — كل الفئات، كل الولايات.">
 <meta property="og:type" content="website">
+<meta property="og:url" content="https://salvadorhm10.github.io/andek/">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="عندك — Andek">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%236D4AFF'/%3E%3Ctext x='32' y='44' font-size='34' text-anchor='middle' fill='white' font-family='sans-serif' font-weight='bold'%3E%D8%B9%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -152,6 +156,12 @@ html[data-theme="dark"] .status{color:#D9D2FF}
 .art b{color:var(--brand-dark)}
 html[data-theme="dark"] .art b{color:#D9D2FF}
 .legal-panel h3{margin-bottom:10px}
+.fab-wrap{position:fixed; inset-inline-end:16px; bottom:96px; z-index:95; display:flex; flex-direction:column; align-items:flex-end; gap:10px}
+@media (min-width:861px){ .fab-wrap{bottom:24px} }
+.fab-btn{width:56px; height:56px; border-radius:50%; background:var(--brand); color:#fff; display:grid; place-items:center; box-shadow:0 12px 26px rgba(20,8,60,.35); border:none; cursor:pointer}
+.fab-menu{display:none; flex-direction:column; gap:8px; align-items:stretch}
+.fab-menu.open{display:flex}
+.fab-item{background:var(--card); color:var(--ink); border:1px solid var(--border); padding:11px 18px; border-radius:999px; font-weight:800; font-size:14px; box-shadow:0 8px 20px rgba(20,8,60,.18); text-align:center; cursor:pointer}
 .timeline{display:flex; flex-direction:column; gap:0; margin-top:8px}
 .timeline .step{display:flex; gap:12px; position:relative; padding-bottom:18px}
 .timeline .step::before{content:""; position:absolute; inset-inline-start:11px; top:26px; bottom:0; width:2px; background:var(--border)}
@@ -312,6 +322,7 @@ footer li{list-style:none; color:var(--muted); font-size:14px; font-weight:600; 
     <button data-nav="seller"><span class="d-ic"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3.2" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M3.5 19.5a5.5 5.5 0 0 1 11 0M16.2 5.3a3.2 3.2 0 0 1 0 5.7M17.6 14.3a5.5 5.5 0 0 1 2.9 5.2" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></span></span> فضاء البائع — محلي التجاري</button>
     <button data-nav="courier"><span class="d-ic"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="5.5" cy="17" r="2.4" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="18.5" cy="17" r="2.4" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M5.5 17h5l2.2-6.5h2.8M13 4.5h2.2l1.6 6M8.5 8h4.5l-1.2 3.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span></span> فضاء الموصّل — فرص العمل</button>
     <button data-nav="legal"><span class="d-ic"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v18M8.5 21h7M6 7l-2.5 6a3.25 3.25 0 0 0 5 0L6 7Zm12 0-2.5 6a3.25 3.25 0 0 0 5 0L18 7ZM6 7h12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span></span> القوانين والأنظمة</button>
+    <button data-nav="support"><span class="d-ic"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 13a8 8 0 0 1 16 0" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><path d="M3 13.5A1.5 1.5 0 0 1 6 12v4a1.5 1.5 0 0 1-3 0v-2.5ZM21 13.5A1.5 1.5 0 0 0 18 12v4a1.5 1.5 0 0 0 3 0v-2.5ZM18 19a3 3 0 0 1-3 2h-2" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></span></span> مركز المساعدة والتواصل</button>
     <button onclick="closeDrawer(); openComplaint()"><span class="d-ic"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 8v5M12 16.5v.5M10.3 3.8 2.6 17a2 2 0 0 0 1.7 3h15.4a2 2 0 0 0 1.7-3L13.7 3.8a2 2 0 0 0-3.4 0Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg></span></span> تقديم شكوى</button>
     <button data-nav="audit"><span class="d-ic"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l7 2.5V11c0 4.8-3 8.4-7 10-4-1.6-7-5.2-7-10V5.5L12 3Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="m9.2 11.6 2 2 3.6-3.8" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span></span> سجلّ النظام والحماية</button>
   </nav>
@@ -339,7 +350,7 @@ footer li{list-style:none; color:var(--muted); font-size:14px; font-weight:600; 
       <div class="locbar">
         <div class="field"><label>الولاية</label><select id="selWilaya"></select></div>
         <div class="field"><label>البلدية</label><select id="selCommune"></select></div>
-        <div class="field"><label>ما الذي تبحث عنه؟</label><input id="searchInput" type="text" list="searchList" placeholder="مثال: سكر، دواء، خبز، هاتف…"><datalist id="searchList"></datalist></div>
+        <div class="field" style="position:relative"><label>ما الذي تبحث عنه؟</label><input id="searchInput" type="text" style="padding-inline-end:52px" list="searchList" placeholder="مثال: سكر، دواء، خبز، هاتف…"><datalist id="searchList"></datalist><button type="button" class="icon-btn" title="بحث صوتي" onclick="voiceSearch()" style="position:absolute; inset-inline-end:6px; bottom:5px; width:38px; height:38px"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M12 15a3.5 3.5 0 0 0 3.5-3.5v-6a3.5 3.5 0 1 0-7 0v6A3.5 3.5 0 0 0 12 15Zm7-3.5a7 7 0 0 1-14 0M12 18.5V21M9 21h6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></button></div>
         <button class="btn btn-primary" onclick="applyLocation()"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-6.5-5.2-6.5-10.3a6.5 6.5 0 0 1 13 0C18.5 15.8 12 21 12 21Z" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="10.6" r="2.3" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></span> حدّد موقعي</button>
       </div>
       <p style="margin-top:10px;color:var(--muted);font-size:13px;font-weight:600">موقعك الحالي للعرض: <b id="locLabel">الجزائر الوسطى، الجزائر</b> — النتائج مرتبة من الأقرب إليك.</p>
@@ -408,6 +419,19 @@ footer li{list-style:none; color:var(--muted); font-size:14px; font-weight:600; 
 
   <section class="block" style="padding-top:6px">
     <div class="wrap">
+      <div class="sec-head"><div><h2>كيف يعمل «عندك»؟</h2><p>ثلاث خطوات — من محل حيّك إلى باب منزلك</p></div></div>
+      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:12px;margin-bottom:26px">
+        <div class="panel" style="text-align:center"><div style="width:46px;height:46px;border-radius:50%;background:var(--tint-2);color:var(--brand-dark);display:grid;place-items:center;font-weight:900;font-size:20px;margin:0 auto 8px">1</div><b>اختر من محل قريب</b><p style="color:var(--muted);font-weight:600;margin-top:4px">تصفّح بضائع محلات حيّك الحقيقية مرتبة من الأقرب إليك، بأسعار المحل نفسها.</p></div>
+        <div class="panel" style="text-align:center"><div style="width:46px;height:46px;border-radius:50%;background:var(--tint-2);color:var(--brand-dark);display:grid;place-items:center;font-weight:900;font-size:20px;margin:0 auto 8px">2</div><b>أكّد الطلب وادفع عند الاستلام</b><p style="color:var(--muted);font-weight:600;margin-top:4px">رسوم التوصيل والإكرامية ظاهرة قبل التأكيد — بلا أي رسوم خفية.</p></div>
+        <div class="panel" style="text-align:center"><div style="width:46px;height:46px;border-radius:50%;background:var(--tint-2);color:var(--brand-dark);display:grid;place-items:center;font-weight:900;font-size:20px;margin:0 auto 8px">3</div><b>الموصّل الأقرب يوصّل طلبك</b><p style="color:var(--muted);font-weight:600;margin-top:4px">يُشعَر أقرب موصّل متاح، وتتابع طلبك خطوة بخطوة حتى باب منزلك.</p></div>
+      </div>
+      <div style="display:flex;gap:8px;flex-wrap:wrap;margin-bottom:30px">
+        <span class="chip" style="cursor:default">دفع عند الاستلام 100%</span>
+        <span class="chip" style="cursor:default">سياسة إرجاع وتعويض رسمية</span>
+        <span class="chip" style="cursor:default">شكاوى برقم مرجعي ومتابعة نزاعات</span>
+        <span class="chip" style="cursor:default">أسعار المحل نفسها — بلا زيادة</span>
+        <span class="chip" style="cursor:default">دعم 7/7</span>
+      </div>
       <div class="sec-head"><div><h2>أسئلة شائعة</h2><p>والدعم متوفر 7/7 على support@andek.dz</p></div></div>
       <div class="panel">
         <details style="padding:10px 0;border-bottom:1px solid var(--border)"><summary style="font-weight:800;cursor:pointer">كيف يصلني طلبي؟</summary><p style="color:var(--muted);font-weight:600;margin-top:6px">عند تأكيد الطلب، يحضّره المحل ويُرسَل الإشعار إلى أقرب موصّل متاح. يقبل الموصّل الطلب ويستلمه ويوصّله إلى باب منزلك، ويمكنك متابعة كل خطوة في «طلباتي» ومشاركة التتبع مع من تريد.</p></details>
@@ -472,6 +496,7 @@ footer li{list-style:none; color:var(--muted); font-size:14px; font-weight:600; 
       <div style="display:grid;grid-template-columns:1.5fr 1fr;gap:18px;align-items:start" id="cartLayout">
         <div class="panel"><h3>محتويات السلة</h3><div class="sub" id="cartStoreName"></div><div id="cartItems"></div></div>
         <div class="panel"><h3>إتمام الطلب</h3><div class="sub">معلومات التوصيل — يُرسَل الطلب إلى المحل، ويُشعَر أقرب موصّل</div>
+        <div class="field" style="margin:10px 0"><label>عنوان محفوظ</label><select id="coAddrBook" onchange="applyAddress(this.value)"><option value="">— إدخال يدوي / عنوان جديد —</option></select></div>
           <form id="checkoutForm" class="form-grid">
             <div><label>الاسم الكامل</label><input required id="coName" placeholder="مثال: محمد بن أحمد"></div>
             <div><label>رقم الهاتف</label><input required id="coPhone" inputmode="tel" placeholder="05 / 06 / 07 …" inputmode="tel"></div>
@@ -505,6 +530,7 @@ footer li{list-style:none; color:var(--muted); font-size:14px; font-weight:600; 
   <section class="block">
     <div class="wrap">
       <div class="sec-head"><div><h2>طلباتي</h2><p>تابع حالة طلبك خطوة بخطوة — من المحل حتى باب منزلك</p></div></div>
+      <div id="profilePanel"></div>
       <div id="walletPanel"></div>
       <div id="ordersList"></div>
       <div id="myComplaints"></div>
@@ -530,6 +556,59 @@ footer li{list-style:none; color:var(--muted); font-size:14px; font-weight:600; 
       <div class="sec-head"><div><h2>فضاء الموصّل</h2><p>الشغل يوصلك حسب قربك — كل طلبية جديدة يروح إشعارها لأقرب موصّل متاح</p></div></div>
       <div class="notify" style="margin-bottom:16px"><b>كيف يعمل التوصيل؟</b> — عند وصول أي طلبية، النظام يُشعر أقرب موصّل متاح من المحل. الموصّل ينتقل من موقعه الحالي نحو المحل، يستلم الطلب، ثم يكمل طريقه نحو عنوان الزبون. مداخيلك من كل طلبية = رسم التوصيل (يُحسب حسب المسافة المقطوعة) + أي إكرامية تؤول إليك كاملة.</div>
       <div id="courierRoot"></div>
+    </div>
+  </section>
+</main>
+
+<!-- ================= SUPPORT ================= -->
+<main id="view-support" class="view">
+  <section class="block">
+    <div class="wrap">
+      <div class="sec-head"><div><h2>مركز المساعدة والتواصل</h2><p>قنوات رسمية للتواصل مع إدارة «عندك» — متوفرون 7/7 من 8:00 إلى 22:00 بتوقيت الجزائر</p></div></div>
+
+      <div class="panel">
+        <h3>قنوات التواصل المباشر</h3>
+        <div class="sub">اختر القناة الأنسب — نردّ على الرسائل خلال ساعات العمل، ونعالج الشكاوى عبر الآلية الرسمية حصراً</div>
+        <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:10px;margin-top:10px">
+          <a class="btn btn-soft" href="tel:+213550000000" style="justify-content:center">اتصال هاتفي — ‎+213 550 00 00 00‎</a>
+          <a class="btn btn-soft" target="_blank" rel="noopener" href="https://wa.me/213550000000" style="justify-content:center">واتساب الدعم</a>
+          <a class="btn btn-soft" href="mailto:support@andek.dz" style="justify-content:center">البريد الإلكتروني — support@andek.dz</a>
+        </div>
+      </div>
+
+      <div class="panel">
+        <h3>تتبع طلبك</h3>
+        <div class="sub">أدخل رقم الطلب (مثال: A-1001) ورقم الهاتف المستعمل عند الطلب لعرض حالة الطلب ومساره كاملاً</div>
+        <div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:10px">
+          <input id="trackId" placeholder="رقم الطلب" style="flex:1;min-width:150px">
+          <input id="trackPhone" inputmode="tel" placeholder="رقم الهاتف" style="flex:1;min-width:150px">
+          <button class="btn btn-primary" onclick="trackOrder()">تتبع</button>
+        </div>
+        <div id="trackResult" style="margin-top:12px"></div>
+      </div>
+
+      <div class="panel">
+        <h3>أرسل رسالتك</h3>
+        <div class="sub">تصل الرسائل إلى إدارة المنصة وتُتابَع في «سجلّ النظام والحماية» — للشكاوى المتعلقة بطلب محدد استخدم «تقديم شكوى» لضمان الرقم المرجعي</div>
+        <form class="form-grid" onsubmit="submitContact(event)" style="margin-top:10px">
+          <div><label>الاسم الكامل</label><input required id="ctName"></div>
+          <div><label>رقم الهاتف</label><input required id="ctPhone" inputmode="tel" placeholder="05 / 06 / 07 …"></div>
+          <div><label>موضوع الرسالة</label><select id="ctSubject"><option>استفسار عام</option><option>مشكلة تقنية</option><option>اقتراح</option><option>شراكة أعمال</option><option>أخرى</option></select></div>
+          <div class="full"><label>رسالتك</label><textarea required id="ctMsg" rows="3" placeholder="اكتب رسالتك بالتفصيل…"></textarea></div>
+          <div class="full"><button class="btn btn-primary" type="submit">إرسال الرسالة</button></div>
+        </form>
+      </div>
+
+      <div class="panel">
+        <h3>روابط سريعة</h3>
+        <div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:8px">
+          <button class="btn btn-soft btn-sm" onclick="openComplaint()">تقديم شكوى</button>
+          <button class="btn btn-soft btn-sm" onclick="showView('legal')">القوانين والأنظمة</button>
+          <button class="btn btn-soft btn-sm" onclick="showView('orders')">طلباتي وشكاويّ</button>
+          <button class="btn btn-soft btn-sm" onclick="showView('home')">الأسئلة الشائعة</button>
+        </div>
+      </div>
+
     </div>
   </section>
 </main>
@@ -607,6 +686,8 @@ footer li{list-style:none; color:var(--muted); font-size:14px; font-weight:600; 
       <div id="adminBar"></div>
       <div id="adminQueue"></div>
       <div id="adminComplaints"></div>
+      <div id="adminInbox"></div>
+      <div id="adminBackup"></div>
       <div id="adminAnalytics"></div>
       <div class="panel"><h3>آخر العمليات المسجلة</h3><div class="sub">سجلّ إلحاقي فقط (Append-Only): لا تعديل ولا حذف لأي سطر</div>
         <div style="overflow-x:auto"><table><thead><tr><th>الوقت</th><th>الفاعل</th><th>العملية</th><th>التفاصيل</th></tr></thead><tbody id="auditBody"></tbody></table></div>
@@ -628,6 +709,15 @@ footer li{list-style:none; color:var(--muted); font-size:14px; font-weight:600; 
   </div>
   <div class="wrap" style="margin-top:22px;color:var(--muted);font-size:13px;font-weight:600">© 2026 عندك — Andek. نسخة تجريبية أولى (بيانات عرض تجريبية).</div>
 </footer>
+
+<div class="fab-wrap" id="fabWrap">
+  <div class="fab-menu" id="fabMenu">
+    <a class="fab-item" target="_blank" rel="noopener" href="https://wa.me/213550000000">واتساب الدعم</a>
+    <a class="fab-item" href="tel:+213550000000">اتصال هاتفي</a>
+    <button class="fab-item" onclick="toggleFab(); showView('support')">مركز المساعدة والتواصل</button>
+  </div>
+  <button class="fab-btn" onclick="toggleFab()" aria-label="تواصل سريع"><svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true"><path d="M21 12a8 8 0 0 1-8 8H4l2.2-2.9A8 8 0 1 1 21 12Z" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"/><path d="M8.5 12h.01M12 12h.01M15.5 12h.01" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/></svg></button>
+</div>
 
 <div id="notifPanel" class="panel" style="display:none">
   <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:6px"><b style="font-size:17px"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5a6 6 0 0 1 12 0c0 4 1.2 5.4 2 6.5H4c.8-1.1 2-2.5 2-6.5Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M10 19a2.2 2.2 0 0 0 4 0" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></span> الإشعارات</b><button class="btn btn-ghost btn-sm" onclick="markNotifsRead()">تعليم الكل كمقروء</button></div>
@@ -777,7 +867,7 @@ function seedState(){
   products.forEach(p => { p.stock = STOCK0[p.id] || "in"; p.stockUpdatedAt = Date.now() - 3600e3; });
   const PH0 = {c1:"0550 14 20 33", c2:"0661 55 10 20", c3:"0770 90 80 70", c4:"0555 66 77 88"};
   couriers.forEach(c => { c.phone = PH0[c.id]; c.wilaya = "الجزائر"; c.commune = "الجزائر الوسطى"; c.verified = "verified"; c.docType = "رخصة القيادة"; });
-  return { v:1, stores, products, couriers, orders:[], complaints:[], cart:{storeId:null, items:{}}, myStoreId:null, audit:[], seq:{order:1000, complaint:5000}, points:0, messages:{} };
+  return { v:1, stores, products, couriers, orders:[], complaints:[], inbox:[], addresses:[], profile:null, cart:{storeId:null, items:{}}, myStoreId:null, audit:[], seq:{order:1000, complaint:5000, msg:7000}, points:0, messages:{} };
 }
 /* ================== الحالة ================== */
 const LS_KEY = "andek_state_v1";
@@ -803,7 +893,16 @@ const DataLayer = {
   read(){ try { return JSON.parse(localStorage.getItem(LS_KEY)); } catch(e){ return null; } },
   persist(s){ try { localStorage.setItem(LS_KEY, JSON.stringify(s)); } catch(e){} }
 };
-function save(){ DataLayer.persist(S); }
+function save(){ DataLayer.persist(S); snapState(); }
+function snapState(){ try {
+  const now = Date.now();
+  const snaps = JSON.parse(localStorage.getItem("andek_snaps_v1") || "[]");
+  const data = JSON.stringify(S);
+  if (snaps.length && (now - snaps[0].t < 60000 || snaps[0].data === data)) return;
+  snaps.unshift({t: now, data: data});
+  while (snaps.length > 5) snaps.pop();
+  localStorage.setItem("andek_snaps_v1", JSON.stringify(snaps));
+} catch(e){} }
 function audit(actor, action, details){
   S.audit.unshift({t: Date.now(), actor, action, details});
   if (S.audit.length > 400) S.audit.length = 400;
@@ -814,6 +913,11 @@ S.favs = S.favs || {products: [], stores: []};
 S.complaints = S.complaints || [];
 S.seq = S.seq || {order:1000};
 if (typeof S.seq.complaint !== "number") S.seq.complaint = 5000;
+S.inbox = S.inbox || [];
+S.addresses = S.addresses || [];
+if (typeof S.profile === "undefined") S.profile = null;
+S.seq = S.seq || {order:1000, complaint:5000};
+if (typeof S.seq.msg !== "number") S.seq.msg = 7000;
 S.notifs = S.notifs || [];
 S.reviews = S.reviews || {};
 S.recent = S.recent || [];
@@ -893,7 +997,7 @@ function readImg(input, target, prevId){
 </script>
 <script>
 /* ================== التنقل ================== */
-const VIEWS = ["home","stores","store","cart","orders","seller","courier","audit","legal"];
+const VIEWS = ["home","stores","store","cart","orders","seller","courier","audit","legal","support"];
 function showView(v){
   currentView = v;
   VIEWS.forEach(x => { const el = $("view-"+x); if (el) el.classList.toggle("active", x === v); });
@@ -905,7 +1009,7 @@ function showView(v){
   if (v === "orders") renderOrders();
   if (v === "seller"){ renderSeller(); renderQuickStock(); }
   if (v === "courier") renderCourier();
-  if (v === "audit"){ renderAudit(); renderAdminComplaints(); }
+  if (v === "audit"){ renderAudit(); renderAdminComplaints(); renderAdminInbox(); renderAdminBackup(); }
 }
 document.querySelectorAll("[data-nav]").forEach(b => b.addEventListener("click", () => showView(b.dataset.nav)));
 function openDrawer(){ $("drawer").classList.add("open"); $("drawerOverlay").classList.add("open"); }
@@ -1206,6 +1310,7 @@ function openStore(id){
     + '<div class="meta" style="font-size:14px"><span class="stars">★ ' + s.rating + '</span><span>(' + s.reviews + ' تقييم)</span><span>' + ico("clock", 13) + ' ' + esc(s.hours) + '</span><span class="status ' + (isOpenNow(s) ? "green" : "red") + '">' + (isOpenNow(s) ? "مفتوح الآن" : "مغلق") + '</span>' + tierBadge(s) + '<span>' + ico("shield", 13) + ' ثقة ' + trustScore(s) + '%</span>' + (closingSoon(s) ? '<span style="color:var(--amber);font-weight:900">يغلق قريباً</span>' : '') + '</div>'
     + '<p style="color:var(--muted);font-weight:600;margin-top:6px">' + esc(s.desc || "") + '</p></div>'
     + '<div style="display:flex;flex-direction:column;gap:8px"><a class="btn btn-soft btn-sm" href="tel:' + esc(s.phone) + '">' + ico("call", 13) + ' ' + esc(s.phone) + '</a>'
+    + (s.phone ? '<a class="btn btn-soft btn-sm" target="_blank" rel="noopener" href="' + waLink(s.phone) + '">' + ico("chat", 13) + ' واتساب المحل</a>' : "")
     + '<span class="btn btn-soft btn-sm" style="cursor:default">' + ico("scooter", 14) + ' التوصيل يبدأ من ' + fmt(deliveryFee(d)) + '</span></div></div></div>'
     + '<div class="sec-head"><div><h2>بضاعة المحل</h2><p>' + prods.length + ' منتج متوفر</p></div></div>'
     + '<div class="grid">' + prods.map(productCardHTML).join("") + '</div>'
@@ -1427,6 +1532,7 @@ function cartTotals(){
 function renderCart(){
   syncMethodCards();
   if (S.buyerPhone && !$("coPhone").value) $("coPhone").value = S.buyerPhone;
+  fillAddrBook();
   if (S.buyerName && !$("coName").value) $("coName").value = S.buyerName;
   const {items, sub, fee, discount, pointsDiscount, store} = cartTotals();
   $("cartStoreName").textContent = store ? "من محل: " + store.name + " — " + store.commune + "، " + store.wilaya : "";
@@ -1533,6 +1639,7 @@ function submitOrder(){
   S.promo = null;
   S.cart = {storeId: null, items: {}};
   save(); updateCartBadge();
+  rememberAddress(name, phone, $("coAddress").value.trim());
   toast("تم استلام طلبك " + id + note);
   showView("orders");
 }
@@ -1588,6 +1695,7 @@ function renderOrders(){
     ? S.orders.map(o => orderCardHTML(o, "buyer")).join("")
     : '<div class="empty">لا توجد لديك طلبات بعد. ابدأ طلبك الأول من السوق </div>';
   renderMyComplaints();
+  renderProfile();
 }
 function chatHTML(o, viewer){
   const msgs = (S.messages && S.messages[o.id]) || [];
@@ -2031,6 +2139,193 @@ function confirmCancel(oid){
 
 </script>
 <script>
+/* ================== التواصل والتتبع والحساب والنسخ الاحتياطي ================== */
+function waLink(phone){
+  let d = String(phone || "").replace(/\D/g, "");
+  if (d.startsWith("00")) d = d.slice(2);
+  if (d.startsWith("0")) d = "213" + d.slice(1);
+  return "https://wa.me/" + d;
+}
+function toggleFab(){ const m = $("fabMenu"); if (m) m.classList.toggle("open"); }
+function voiceSearch(){
+  const SR = window.SpeechRecognition || window.webkitSpeechRecognition;
+  if (!SR){ toast("المتصفح لا يدعم البحث الصوتي"); return; }
+  try {
+    const rec = new SR();
+    rec.lang = "ar-DZ";
+    toast("تحدّث الآن…");
+    rec.onresult = e => {
+      const text = e.results[0][0].transcript || "";
+      const inp = $("searchInput");
+      if (inp && text){ inp.value = text; inp.dispatchEvent(new Event("input", {bubbles: true})); }
+    };
+    rec.onerror = () => toast("تعذّر التعرف على الصوت — حاول مجدداً");
+    rec.start();
+  } catch(e){ toast("تعذّر تشغيل البحث الصوتي"); }
+}
+function submitContact(ev){
+  ev.preventDefault();
+  const name = $("ctName").value.trim();
+  const phone = $("ctPhone").value.trim();
+  const msg = $("ctMsg").value.trim();
+  if (!name || !msg){ toast("أكمل الاسم والرسالة"); return; }
+  if (!validDZPhone(phone)){ toast("أدخل رقم هاتف جزائري صحيحاً (05/06/07 أو +213)"); return; }
+  const ref = "MSG-" + (++S.seq.msg);
+  S.inbox.unshift({id: ref, name: name, phone: normPhone(phone), subject: $("ctSubject").value, msg: msg, t: Date.now(), read: false});
+  audit(name, "رسالة تواصل " + ref, $("ctSubject").value);
+  save();
+  ["ctName","ctPhone","ctMsg"].forEach(i => { const el = $(i); if (el) el.value = ""; });
+  toast("وصلت رسالتك — مرجعها " + ref + "، ونردّ خلال ساعات العمل");
+}
+function renderAdminInbox(){
+  const box = $("adminInbox"); if (!box) return;
+  const list = S.inbox || [];
+  const unread = list.filter(m => !m.read).length;
+  box.innerHTML = '<div class="panel"><h3>رسائل التواصل' + (unread ? ' <span class="status amber">' + unread + ' غير مقروءة</span>' : '') + '</h3><div class="sub">رسائل مركز المساعدة — تُحفظ في السجل ولا تُمحى</div>'
+    + (list.length ? list.map(m => `<div style="border:1px solid var(--border);border-radius:14px;padding:12px 14px;margin-top:10px;${m.read ? "opacity:.75" : ""}">
+        <div style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px;align-items:center"><b>${m.id} — ${esc(m.subject)}</b><span style="color:var(--muted);font-weight:700">${new Date(m.t).toLocaleString("ar-DZ")}</span></div>
+        <div style="font-weight:700;margin-top:4px">${esc(m.name)} — <a href="tel:${esc(m.phone)}" style="color:var(--brand)">${esc(m.phone)}</a></div>
+        <p style="font-weight:600;color:var(--muted);margin-top:2px">${esc(m.msg)}</p>
+        <button class="btn btn-soft btn-sm" onclick="setMsgRead('${m.id}')">${m.read ? "تحديد كغير مقروءة" : "تحديد كمقروءة"}</button></div>`).join("")
+      : '<div class="empty">لا توجد رسائل واردة حتى الآن.</div>')
+    + '</div>';
+}
+function setMsgRead(id){
+  const m = (S.inbox || []).find(x => x.id === id); if (!m) return;
+  m.read = !m.read;
+  audit("الإدارة", (m.read ? "قراءة" : "إعادة فتح") + " رسالة " + id, m.subject);
+  save(); renderAdminInbox();
+}
+function trackOrder(){
+  const box = $("trackResult"); if (!box) return;
+  const id = ($("trackId").value || "").trim().toUpperCase();
+  const ph = normPhone($("trackPhone").value || "");
+  const o = S.orders.find(x => x.id.toUpperCase() === id);
+  if (!o || !ph || (o.buyer.phone !== ph && !(o.gift && normPhone(o.gift.phone || "") === ph))){
+    box.innerHTML = '<div class="empty" style="color:var(--red)">تعذّر العثور على الطلب — تحقق من رقم الطلب ورقم الهاتف المستعمل عند الطلب</div>';
+    return;
+  }
+  const s = storeById(o.storeId);
+  const courier = o.courierId ? S.couriers.find(c => c.id === o.courierId) : null;
+  const steps = (o.timeline || []).map(e => '<div class="step done"><div class="dot">✓</div><div><b style="font-size:14.5px">' + (STATUS_LABEL[e.st] || e.st) + '</b><div style="color:var(--muted);font-size:12.5px;font-weight:700">' + new Date(e.t).toLocaleString("ar-DZ") + '</div></div></div>').join("");
+  box.innerHTML = '<div style="border:1px solid var(--border);border-radius:14px;padding:14px">'
+    + '<div style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px;align-items:center"><b>طلب ' + o.id + '</b><span class="status ' + (o.status === "delivered" || o.status === "done" ? "green" : o.status === "cancelled" ? "red" : "") + '">' + (STATUS_LABEL[o.status] || o.status) + '</span></div>'
+    + '<div class="sub">من «' + esc(s ? s.name : "") + '» — المجموع: ' + fmt(o.total) + (courier ? ' — الموصّل: ' + esc(courier.name) : '') + '</div>'
+    + '<div class="timeline" style="margin-top:10px">' + steps + '</div></div>';
+}
+function renderProfile(){
+  const box = $("profilePanel"); if (!box) return;
+  const name = S.profile ? S.profile.name : (S.buyerName || "");
+  const phone = S.profile ? S.profile.phone : (S.buyerPhone || "");
+  box.innerHTML = '<div class="panel" style="margin-bottom:16px"><h3>حسابي ودفتر العناوين</h3>'
+    + '<div class="sub">بياناتك محفوظة على جهازك وتُملأ تلقائياً عند الطلب — رقم الهاتف هو هوية حسابك في «عندك»</div>'
+    + '<div class="form-grid" style="margin-top:10px"><div><label>الاسم الكامل</label><input id="pfName" value="' + esc(name) + '"></div>'
+    + '<div><label>رقم الهاتف</label><input id="pfPhone" inputmode="tel" value="' + esc(phone) + '"></div></div>'
+    + '<button class="btn btn-soft btn-sm" style="margin-top:10px" onclick="saveProfile()">حفظ بياناتي</button>'
+    + '<div style="margin-top:16px;border-top:1px solid var(--border);padding-top:12px"><b>عناويني المحفوظة</b>'
+    + ((S.addresses || []).length ? S.addresses.map((a, i) => '<div style="display:flex;justify-content:space-between;gap:8px;align-items:center;border:1px solid var(--border);border-radius:12px;padding:9px 12px;margin-top:8px"><span style="font-weight:700">' + esc(a.label) + ' — ' + esc(a.address) + '</span><button class="btn btn-ghost btn-sm" style="color:var(--red)" onclick="delAddress(' + i + ')">حذف</button></div>').join("") : '<div class="empty" style="padding:8px">لا توجد عناوين محفوظة بعد — تُحفظ تلقائياً عند أول طلب، أو أضفها يدوياً</div>')
+    + '<div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:10px"><input id="adLabel" placeholder="اسم العنوان (المنزل، العمل…)" style="flex:1;min-width:160px"><input id="adText" placeholder="العنوان بالتفصيل" style="flex:2;min-width:200px"><button class="btn btn-soft btn-sm" onclick="addAddress()">إضافة عنوان</button></div>'
+    + '</div></div>';
+}
+function saveProfile(){
+  const name = $("pfName").value.trim();
+  const phone = $("pfPhone").value.trim();
+  if (!name){ toast("أدخل الاسم الكامل"); return; }
+  if (!validDZPhone(phone)){ toast("أدخل رقم هاتف جزائري صحيحاً (05/06/07 أو +213)"); return; }
+  S.profile = {name: name, phone: normPhone(phone)};
+  S.buyerName = name; S.buyerPhone = normPhone(phone);
+  audit(name, "تحديث بيانات الحساب", S.profile.phone);
+  save(); renderProfile();
+  toast("حُفظت بياناتك");
+}
+function addAddress(){
+  const label = $("adLabel").value.trim();
+  const text = $("adText").value.trim();
+  if (!label || !text){ toast("أكمل اسم العنوان ونصه"); return; }
+  const name = S.profile ? S.profile.name : (S.buyerName || "");
+  const phone = S.profile ? S.profile.phone : (S.buyerPhone || "");
+  S.addresses.push({label: label, address: text, name: name, phone: phone});
+  audit("المشتري", "إضافة عنوان محفوظ", label);
+  save(); renderProfile();
+  toast("أُضيف العنوان إلى دفترك");
+}
+function delAddress(i){
+  const a = (S.addresses || [])[i]; if (!a) return;
+  S.addresses.splice(i, 1);
+  audit("المشتري", "حذف عنوان محفوظ", a.label);
+  save(); renderProfile();
+}
+function fillAddrBook(){
+  const sel = $("coAddrBook"); if (!sel) return;
+  const cur = sel.value;
+  sel.innerHTML = '<option value="">— إدخال يدوي / عنوان جديد —</option>' + (S.addresses || []).map((a, i) => '<option value="' + i + '">' + esc(a.label) + " — " + esc(a.address) + '</option>').join("");
+  sel.value = cur;
+}
+function applyAddress(v){
+  if (v === "" || v == null) return;
+  const a = (S.addresses || [])[Number(v)]; if (!a) return;
+  if (a.name) $("coName").value = a.name;
+  if (a.phone) $("coPhone").value = a.phone;
+  $("coAddress").value = a.address;
+  toast("طُبّق العنوان المحفوظ: " + a.label);
+}
+function rememberAddress(name, phone, address){
+  if (!address) return;
+  S.profile = {name: name, phone: normPhone(phone)};
+  if (!(S.addresses || []).some(a => a.address === address)){
+    S.addresses.push({label: S.addresses.length ? "عنوان " + (S.addresses.length + 1) : "المنزل", address: address, name: name, phone: normPhone(phone)});
+  }
+  save();
+}
+function exportData(){
+  const payload = {app: "andek", kind: "backup", v: 1, exportedAt: new Date().toISOString(), state: S};
+  const blob = new Blob([JSON.stringify(payload)], {type: "application/json"});
+  const a = document.createElement("a");
+  a.href = URL.createObjectURL(blob);
+  a.download = "andek-backup-" + new Date().toISOString().slice(0, 10) + ".json";
+  a.click();
+  setTimeout(() => URL.revokeObjectURL(a.href), 4000);
+  audit("الإدارة", "تصدير نسخة احتياطية", "ملف JSON كامل");
+  toast("تم تصدير النسخة الاحتياطية");
+}
+function importData(input){
+  const f = input.files && input.files[0]; if (!f) return;
+  const r = new FileReader();
+  r.onload = () => {
+    try {
+      const parsed = JSON.parse(r.result);
+      const st = parsed && parsed.state ? parsed.state : parsed;
+      if (!st || !Array.isArray(st.stores) || !Array.isArray(st.products)) throw new Error("bad");
+      if (!confirm("سيؤدي الاستيراد إلى استبدال جميع البيانات الحالية ببيانات النسخة الاحتياطية. متابعة؟")) return;
+      localStorage.setItem("andek_state_v1", JSON.stringify(st));
+      location.reload();
+    } catch(e){ toast("ملف غير صالح — تعذّر الاستيراد"); }
+  };
+  r.readAsText(f);
+  input.value = "";
+}
+function restoreSnap(i){
+  let snaps = [];
+  try { snaps = JSON.parse(localStorage.getItem("andek_snaps_v1") || "[]"); } catch(e){}
+  if (!snaps[i]) return;
+  if (!confirm("استعادة لقطة " + new Date(snaps[i].t).toLocaleString("ar-DZ") + "؟ ستُستبدل البيانات الحالية.")) return;
+  localStorage.setItem("andek_state_v1", snaps[i].data);
+  location.reload();
+}
+function renderAdminBackup(){
+  const box = $("adminBackup"); if (!box) return;
+  let snaps = [];
+  try { snaps = JSON.parse(localStorage.getItem("andek_snaps_v1") || "[]"); } catch(e){}
+  box.innerHTML = '<div class="panel"><h3>النسخ الاحتياطي وحماية البيانات</h3><div class="sub">تصدير واستيراد كامل للبيانات، ولقطات تلقائية (حتى 5) تُحفظ عند كل تغيير — الاستعادة تستبدل البيانات الحالية بعد تأكيدك</div>'
+    + '<div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:10px"><button class="btn btn-soft btn-sm" onclick="exportData()">تصدير البيانات (JSON)</button>'
+    + '<label class="btn btn-soft btn-sm" style="cursor:pointer">استيراد البيانات<input type="file" accept=".json,application/json" style="display:none" onchange="importData(this)"></label></div>'
+    + '<div style="margin-top:12px"><b>اللقطات التلقائية</b>'
+    + (snaps.length ? snaps.map((sn, i) => '<div style="display:flex;justify-content:space-between;gap:8px;align-items:center;border:1px solid var(--border);border-radius:12px;padding:9px 12px;margin-top:8px"><span style="font-weight:700">' + new Date(sn.t).toLocaleString("ar-DZ") + ' — ' + Math.round((sn.data || "").length / 1024) + ' KB</span><button class="btn btn-ghost btn-sm" onclick="restoreSnap(' + i + ')">استعادة</button></div>').join("") : '<div class="empty" style="padding:8px">لا توجد لقطات بعد — تُنشأ تلقائياً عند أول حفظ</div>')
+    + '</div></div>';
+}
+
+</script>
+<script>
 /* ================= اللغات: العربية (الأصل) / English / Français =================
    محرك ترجمة واجهة: يترجم النصوص الظاهرة من القاموس، ويبدّل اتجاه الصفحة.
    أسماء المحلات والمنتجات والولايات والبلديات وبيانات المستخدمين تبقى كما هي (بيانات، لا واجهة). */
@@ -2043,7 +2338,7 @@ en: {
 "خدمات عندك":"Andek services","منصة واحدة لكل شيء — مستوحاة من كبرى منصات التوصيل":"One platform for everything — inspired by the biggest delivery platforms","سوق عندك":"Andek Market","بضائع كل محلات حيّك، مرتبة من الأقرب":"Goods from all your neighborhood stores, nearest first","المخابز والحلويات":"Bakeries & pastries","خبز وحلويات طازجة قريبة منك":"Fresh bread and pastries near you","الصيدلية":"Pharmacy","دواء ومستلزمات صحية بسرعة":"Medicine and health supplies, fast","عندك للأعمال":"Andek for Business","توصيل ونقل لفريقك — فوترة واحدة":"Delivery and transport for your team — one invoice","وكيل عندك":"Andek Agent","اشحن محافظ الزبائن من محلك واربح":"Top up customers' wallets from your shop and earn",
 "فئات السوق":"Market categories","كل فئات محلات الحي، من الغذائية إلى قطع الغيار":"All neighborhood store categories, from groceries to auto parts","أقرب المحلات إليك":"Stores nearest to you","مرتبة حسب المسافة من موقعك":"Sorted by distance from your location","كل المتاجر ←":"All stores ←","منتجات قريبة منك":"Products near you","من محلات حيّك — اطلبها وتوصلك، أو روح اشريها بنفسك":"From your neighborhood stores — order for delivery, or go buy them yourself","نطاق البحث:":"Search radius:","كل المسافات":"All distances","↕ الأقرب إليّ":"↕ Nearest first","الأرخص":"Cheapest","الأعلى تقييماً":"Top rated","المفضلة فقط":"Favorites only","إخفاء غير المتوفر":"Hide out of stock","مفتوح الآن فقط":"Open now only","حيّ الإطلاق فقط":"Pilot neighborhood only","عرض الخريطة":"Show map","عروض اليوم":"Today's deals","تخفيضات حقيقية من محلات قريبة منك":"Real discounts from stores near you","شفتها مؤخراً":"Recently viewed","منتجات تصفحتها من قبل":"Products you browsed before",
 "تغطيتنا":"Our coverage","عندك يعمل في جميع ولايات الوطن":"Andek serves every wilaya in the country","أسئلة شائعة":"FAQ","والدعم متوفر 7/7 على support@andek.dz":"Support available 7/7 at support@andek.dz","كيف يصلني طلبي؟":"How does my order reach me?","كيف يتم الدفع؟":"How do I pay?","كيف أصبح موصّلاً؟":"How do I become a courier?","لديّ محل، كيف أبيع عبر «عندك»؟":"I have a shop — how do I sell on Andek?","راك موصّل توصيل؟ الشغل يوصلك أنت الأول":"Are you a delivery courier? Work comes to you first","سجّل كموصّل ←":"Register as a courier ←","كل المتاجر المسجلة — الأقرب أولاً":"All registered stores — nearest first","الأرخص توصيلاً":"Cheapest delivery","لا توجد متاجر في هذه الفئة بعد.":"No stores in this category yet.","→ رجوع للمتاجر":"→ Back to stores",
-"محتويات السلة":"Cart contents","إتمام الطلب":"Checkout","معلومات التوصيل — يُرسَل الطلب إلى المحل، ويُشعَر أقرب موصّل":"Delivery info — the order goes to the store, and the nearest courier gets notified","الاسم الكامل":"Full name","رقم الهاتف":"Phone number","طريقة الاستلام":"Fulfilment method","توصيل للمنزل":"Home delivery","استلام من المحل":"Pickup from store","يوصّل الموصّل طلبك إلى باب منزلك — الرسوم حسب المسافة":"The courier delivers to your door — fee by distance","استلام مباشر من محل الحي":"Direct pickup from the neighborhood store","مجاني — دون رسوم توصيل ودون انتظار موصّل":"Free — no delivery fee, no waiting for a courier","الدفع":"Payment","عند الاستلام — نقداً":"On delivery — cash","عند الاستلام — CIB":"On delivery — CIB card","عند الاستلام — الذهبية":"On delivery — Edahabia","عند الاستلام — BaridiMob":"On delivery — BaridiMob","عندك كاش — من محفظتي":"Andek Cash — from my wallet","موعد التوصيل":"Delivery time","في أقرب وقت":"As soon as possible","اليوم بين 17:00 و19:00":"Today 17:00–19:00","اليوم بين 19:00 و21:00":"Today 19:00–21:00","غداً صباحاً 9:00–12:00":"Tomorrow morning 9:00–12:00","إكرامية الموصّل (تؤول إليه كاملة بنسبة 100%)":"Courier tip (100% goes to the courier)","بدون إكرامية":"No tip","هذا الطلب هدية لشخص آخر — اطلب لأحبّتك أينما كانوا":"This order is a gift for someone else — order for your loved ones anywhere","اسم المستلم":"Recipient name","هاتف المستلم":"Recipient phone","العنوان بالتفصيل":"Detailed address","ملاحظات للمحل أو الموصّل (اختياري)":"Notes for the store or courier (optional)","القوانين والأنظمة":"Laws & Regulations","شروط الاستخدام":"Terms of Use","سياسة الخصوصية وحماية البيانات":"Privacy & Data Protection Policy","ضوابط البائعين والمحلات":"Seller & Store Rules","ميثاق سلوك الموصّلين":"Courier Code of Conduct","سياسة الدفع عند الاستلام ومحفظة عندك كاش":"Cash on Delivery & Andek Cash Policy","سياسة الإرجاع والتعويض":"Returns & Compensation Policy","الدعم وتقديم الشكاوى ومتابعة النزاعات":"Support, Complaints & Dispute Tracking","تقديم شكوى":"File a complaint","الإبلاغ عن مشكلة":"Report a problem","إلغاء الطلب":"Cancel order","تأكيد الإلغاء":"Confirm cancellation","الشكاوى ومتابعة النزاعات":"Complaints & dispute tracking","واردة":"Received","بانتظار رد الطرف الآخر":"Awaiting the other party's reply","محلولة":"Resolved","مغلقة":"Closed","تأخر التوصيل":"Late delivery","نقص أو تلف أو عدم مطابقة المنتج":"Missing, damaged or non-matching product","خلاف على السعر أو الفاتورة":"Price or invoice dispute","سلوك الموصّل أو البائع":"Courier or seller conduct","مشكلة في الدفع أو المحفظة":"Payment or wallet issue","أخرى":"Other","بدون طلب محدد":"No specific order","أُلغي الطلب من قبل المشتري":"Cancelled by the buyer","فئة الشكوى":"Complaint category","وصف المشكلة":"Problem description","الطلب المرتبط":"Related order","إرسال الشكوى":"Submit complaint","حالة الشكوى":"Complaint status","تصفّح بضائع المحلات القريبة منك، أو اطلبها لتصلك مع أقرب موصّل. مواد غذائية، خضروات، صيدلية، إلكترونيات… جميع الفئات، من حيّك مباشرة.":"Browse the goods of stores near you, or order them delivered by the nearest courier. Groceries, vegetables, pharmacy, electronics… every category, straight from your neighborhood.","يتم الدفع عند الاستلام نقداً أو ببطاقة CIB أو الذهبية أو عبر BaridiMob، أو مسبقاً من محفظة «عندك كاش»، مع استرداد نقدي بنسبة 2% على كل طلب يُدفع منها.":"Pay on delivery in cash, by CIB or Edahabia card, or via BaridiMob — or in advance from your Andek Cash wallet, with 2% cashback on every order paid from it.","عند تأكيد الطلب، يحضّره المحل ويُرسَل الإشعار إلى أقرب موصّل متاح. يقبل الموصّل الطلب ويستلمه ويوصّله إلى باب منزلك، ويمكنك متابعة كل خطوة في «طلباتي» ومشاركة التتبع مع من تريد.":"Once you confirm, the store prepares your order and the nearest available courier is notified. The courier accepts it, picks it up and delivers it to your door; you can follow every step in My Orders and share the tracking with anyone.","تم تسليم طلبك بنجاح":"Your order was delivered successfully","ادفع طلباتك منها واحصل على استرداد نقدي بنسبة 2% على كل طلب — يُشحَن الرصيد عبر CIB / الذهبية / BaridiMob أو لدى وكيل عندك":"Pay your orders from it and get 2% cashback on every order — top up via CIB / Edahabia / BaridiMob or at an Andek agent","لا توجد لديك طلبات بعد. ابدأ طلبك الأول من السوق":"You have no orders yet. Place your first order from the market","انسخ وادعُ أصدقاءك":"Copy & invite friends","لا توجد رسائل بعد — اكتب أول رسالة لتنسيق الاستلام":"No messages yet — write the first message to coordinate pickup","شكراً لك! نُشر رأيك بنجاح":"Thank you! Your review was published","بإتمام هذا الطلب، أنت توافق على":"By completing this order, you agree to the","بما فيها سياسة الإلغاء والإرجاع والتعويض.":"including the cancellation, returns and compensation policy.","ما رأيك؟ الجودة، السعر، التوصيل…":"Your thoughts? Quality, price, delivery…","ما الذي يميّز محلك؟":"What makes your store special?","سجّل في «فضاء الموصّل» وارفع وثيقتك (بطاقة هوية أو رخصة قيادة) — يراجعها فريقنا، وبعد الاعتماد فعّل حالتك «متاح» لتصلك الطلبات القريبة منك بالإشعارات، ويأخذ الطلبَ الموصّلُ الأقرب إلى المحل. مداخيلك أسبوعية، والإكراميات تؤول إليك بنسبة 100%.":"Register in the Courier Space and upload your document (ID card or driving licence) — our team reviews it, then set yourself Available to receive nearby orders by notification; the courier nearest the store takes the order. Your earnings are weekly, and tips go 100% to you.","نقل وتوصيل لفريقك بلوحة متابعة واحدة وفوترة مركزية وتقارير مفصلة — تدفع فقط مقابل ما تستعمله، دون اشتراكات ولا رسوم خفية، والدعم متوفر على مدار الأسبوع.":"Transport and delivery for your team with one tracking dashboard, central billing and detailed reports — pay only for what you use, no subscriptions or hidden fees, support available 7 days a week.","أرسل هذا النص إلى من تريد ودعهم يتابعون طلبك — كما في المنصات الكبرى:":"Send this text to anyone and let them track your order — just like the big platforms:","ما الذي تحتاجه؟":"What do you need?","أولاً: شروط الاستخدام":"1. Terms of Use","ثانياً: سياسة الخصوصية وحماية البيانات":"2. Privacy & Data Protection Policy","ثالثاً: ضوابط البائعين والمحلات":"3. Seller & Store Rules","رابعاً: ميثاق سلوك الموصّلين":"4. Courier Code of Conduct","خامساً: سياسة الدفع عند الاستلام ومحفظة «عندك كاش»":"5. Cash on Delivery & Andek Cash Policy","سادساً: سياسة الإلغاء والإرجاع والتعويض":"6. Cancellation, Returns & Compensation Policy","أكّد الطلب":"Confirm order","تابع حالة طلبك خطوة بخطوة — من المحل حتى باب منزلك":"Track your order step by step — from the store to your door",
+"محتويات السلة":"Cart contents","إتمام الطلب":"Checkout","معلومات التوصيل — يُرسَل الطلب إلى المحل، ويُشعَر أقرب موصّل":"Delivery info — the order goes to the store, and the nearest courier gets notified","الاسم الكامل":"Full name","رقم الهاتف":"Phone number","طريقة الاستلام":"Fulfilment method","توصيل للمنزل":"Home delivery","استلام من المحل":"Pickup from store","يوصّل الموصّل طلبك إلى باب منزلك — الرسوم حسب المسافة":"The courier delivers to your door — fee by distance","استلام مباشر من محل الحي":"Direct pickup from the neighborhood store","مجاني — دون رسوم توصيل ودون انتظار موصّل":"Free — no delivery fee, no waiting for a courier","الدفع":"Payment","عند الاستلام — نقداً":"On delivery — cash","عند الاستلام — CIB":"On delivery — CIB card","عند الاستلام — الذهبية":"On delivery — Edahabia","عند الاستلام — BaridiMob":"On delivery — BaridiMob","عندك كاش — من محفظتي":"Andek Cash — from my wallet","موعد التوصيل":"Delivery time","في أقرب وقت":"As soon as possible","اليوم بين 17:00 و19:00":"Today 17:00–19:00","اليوم بين 19:00 و21:00":"Today 19:00–21:00","غداً صباحاً 9:00–12:00":"Tomorrow morning 9:00–12:00","إكرامية الموصّل (تؤول إليه كاملة بنسبة 100%)":"Courier tip (100% goes to the courier)","بدون إكرامية":"No tip","هذا الطلب هدية لشخص آخر — اطلب لأحبّتك أينما كانوا":"This order is a gift for someone else — order for your loved ones anywhere","اسم المستلم":"Recipient name","هاتف المستلم":"Recipient phone","العنوان بالتفصيل":"Detailed address","ملاحظات للمحل أو الموصّل (اختياري)":"Notes for the store or courier (optional)","القوانين والأنظمة":"Laws & Regulations","شروط الاستخدام":"Terms of Use","سياسة الخصوصية وحماية البيانات":"Privacy & Data Protection Policy","ضوابط البائعين والمحلات":"Seller & Store Rules","ميثاق سلوك الموصّلين":"Courier Code of Conduct","سياسة الدفع عند الاستلام ومحفظة عندك كاش":"Cash on Delivery & Andek Cash Policy","سياسة الإرجاع والتعويض":"Returns & Compensation Policy","الدعم وتقديم الشكاوى ومتابعة النزاعات":"Support, Complaints & Dispute Tracking","تقديم شكوى":"File a complaint","الإبلاغ عن مشكلة":"Report a problem","إلغاء الطلب":"Cancel order","تأكيد الإلغاء":"Confirm cancellation","الشكاوى ومتابعة النزاعات":"Complaints & dispute tracking","واردة":"Received","بانتظار رد الطرف الآخر":"Awaiting the other party's reply","محلولة":"Resolved","مغلقة":"Closed","تأخر التوصيل":"Late delivery","نقص أو تلف أو عدم مطابقة المنتج":"Missing, damaged or non-matching product","خلاف على السعر أو الفاتورة":"Price or invoice dispute","سلوك الموصّل أو البائع":"Courier or seller conduct","مشكلة في الدفع أو المحفظة":"Payment or wallet issue","أخرى":"Other","بدون طلب محدد":"No specific order","أُلغي الطلب من قبل المشتري":"Cancelled by the buyer","فئة الشكوى":"Complaint category","وصف المشكلة":"Problem description","الطلب المرتبط":"Related order","إرسال الشكوى":"Submit complaint","حالة الشكوى":"Complaint status","تصفّح بضائع المحلات القريبة منك، أو اطلبها لتصلك مع أقرب موصّل. مواد غذائية، خضروات، صيدلية، إلكترونيات… جميع الفئات، من حيّك مباشرة.":"Browse the goods of stores near you, or order them delivered by the nearest courier. Groceries, vegetables, pharmacy, electronics… every category, straight from your neighborhood.","يتم الدفع عند الاستلام نقداً أو ببطاقة CIB أو الذهبية أو عبر BaridiMob، أو مسبقاً من محفظة «عندك كاش»، مع استرداد نقدي بنسبة 2% على كل طلب يُدفع منها.":"Pay on delivery in cash, by CIB or Edahabia card, or via BaridiMob — or in advance from your Andek Cash wallet, with 2% cashback on every order paid from it.","عند تأكيد الطلب، يحضّره المحل ويُرسَل الإشعار إلى أقرب موصّل متاح. يقبل الموصّل الطلب ويستلمه ويوصّله إلى باب منزلك، ويمكنك متابعة كل خطوة في «طلباتي» ومشاركة التتبع مع من تريد.":"Once you confirm, the store prepares your order and the nearest available courier is notified. The courier accepts it, picks it up and delivers it to your door; you can follow every step in My Orders and share the tracking with anyone.","تم تسليم طلبك بنجاح":"Your order was delivered successfully","ادفع طلباتك منها واحصل على استرداد نقدي بنسبة 2% على كل طلب — يُشحَن الرصيد عبر CIB / الذهبية / BaridiMob أو لدى وكيل عندك":"Pay your orders from it and get 2% cashback on every order — top up via CIB / Edahabia / BaridiMob or at an Andek agent","لا توجد لديك طلبات بعد. ابدأ طلبك الأول من السوق":"You have no orders yet. Place your first order from the market","انسخ وادعُ أصدقاءك":"Copy & invite friends","لا توجد رسائل بعد — اكتب أول رسالة لتنسيق الاستلام":"No messages yet — write the first message to coordinate pickup","شكراً لك! نُشر رأيك بنجاح":"Thank you! Your review was published","بإتمام هذا الطلب، أنت توافق على":"By completing this order, you agree to the","بما فيها سياسة الإلغاء والإرجاع والتعويض.":"including the cancellation, returns and compensation policy.","ما رأيك؟ الجودة، السعر، التوصيل…":"Your thoughts? Quality, price, delivery…","ما الذي يميّز محلك؟":"What makes your store special?","سجّل في «فضاء الموصّل» وارفع وثيقتك (بطاقة هوية أو رخصة قيادة) — يراجعها فريقنا، وبعد الاعتماد فعّل حالتك «متاح» لتصلك الطلبات القريبة منك بالإشعارات، ويأخذ الطلبَ الموصّلُ الأقرب إلى المحل. مداخيلك أسبوعية، والإكراميات تؤول إليك بنسبة 100%.":"Register in the Courier Space and upload your document (ID card or driving licence) — our team reviews it, then set yourself Available to receive nearby orders by notification; the courier nearest the store takes the order. Your earnings are weekly, and tips go 100% to you.","نقل وتوصيل لفريقك بلوحة متابعة واحدة وفوترة مركزية وتقارير مفصلة — تدفع فقط مقابل ما تستعمله، دون اشتراكات ولا رسوم خفية، والدعم متوفر على مدار الأسبوع.":"Transport and delivery for your team with one tracking dashboard, central billing and detailed reports — pay only for what you use, no subscriptions or hidden fees, support available 7 days a week.","أرسل هذا النص إلى من تريد ودعهم يتابعون طلبك — كما في المنصات الكبرى:":"Send this text to anyone and let them track your order — just like the big platforms:","ما الذي تحتاجه؟":"What do you need?","أولاً: شروط الاستخدام":"1. Terms of Use","ثانياً: سياسة الخصوصية وحماية البيانات":"2. Privacy & Data Protection Policy","ثالثاً: ضوابط البائعين والمحلات":"3. Seller & Store Rules","رابعاً: ميثاق سلوك الموصّلين":"4. Courier Code of Conduct","خامساً: سياسة الدفع عند الاستلام ومحفظة «عندك كاش»":"5. Cash on Delivery & Andek Cash Policy","سادساً: سياسة الإلغاء والإرجاع والتعويض":"6. Cancellation, Returns & Compensation Policy","مركز المساعدة والتواصل":"Help & Contact Center","قنوات التواصل المباشر":"Direct contact channels","اتصال هاتفي":"Phone call","واتساب الدعم":"Support WhatsApp","البريد الإلكتروني":"Email","تتبع طلبك":"Track your order","رقم الطلب":"Order number","تتبع":"Track","أرسل رسالتك":"Send your message","موضوع الرسالة":"Message subject","استفسار عام":"General inquiry","مشكلة تقنية":"Technical issue","اقتراح":"Suggestion","شراكة أعمال":"Business partnership","رسالتك":"Your message","إرسال الرسالة":"Send message","روابط سريعة":"Quick links","حسابي ودفتر العناوين":"My account & address book","حفظ بياناتي":"Save my details","عناويني المحفوظة":"My saved addresses","إضافة عنوان":"Add address","عنوان محفوظ":"Saved address","إدخال يدوي / عنوان جديد":"Manual entry / new address","رسائل التواصل":"Contact messages","غير مقروءة":"unread","تحديد كمقروءة":"Mark as read","تحديد كغير مقروءة":"Mark as unread","النسخ الاحتياطي وحماية البيانات":"Backup & data protection","تصدير البيانات (JSON)":"Export data (JSON)","استيراد البيانات":"Import data","اللقطات التلقائية":"Automatic snapshots","استعادة":"Restore","كيف يعمل «عندك»؟":"How does Andek work?","اختر من محل قريب":"Choose from a nearby store","أكّد الطلب وادفع عند الاستلام":"Confirm and pay on delivery","الموصّل الأقرب يوصّل طلبك":"The nearest courier delivers your order","دفع عند الاستلام 100%":"100% cash on delivery","سياسة إرجاع وتعويض رسمية":"Official returns & compensation policy","شكاوى برقم مرجعي ومتابعة نزاعات":"Complaints with reference numbers & dispute tracking","أسعار المحل نفسها — بلا زيادة":"Same store prices — no markup","دعم 7/7":"7/7 support","واتساب المحل":"Store WhatsApp","بحث صوتي":"Voice search","حذف":"Delete","أكّد الطلب":"Confirm order","تابع حالة طلبك خطوة بخطوة — من المحل حتى باب منزلك":"Track your order step by step — from the store to your door",
 "فضاء البائع":"Seller space","سجّل محلك، اعرض بضاعتك في دقيقة، واستقبل الطلبات":"Register your store, list your goods in a minute, and receive orders","فضاء الموصّل":"Courier space","الشغل يوصلك حسب قربك — كل طلبية جديدة يروح إشعارها لأقرب موصّل متاح":"Work comes by proximity — every new order notifies the nearest available courier","كيف يعمل التوصيل؟":"How does delivery work?",
 "كل عملية مسجّلة ولا تُمحى — الحذف لدينا أرشفة قابلة للاسترجاع، وليس محواً نهائياً":"Every operation is recorded and never erased — deletion here means recoverable archiving, not wiping","آخر العمليات المسجلة":"Latest recorded operations","سجلّ إلحاقي فقط (Append-Only): لا تعديل ولا حذف لأي سطر":"Append-only log: no line can be edited or deleted","الوقت":"Time","الفاعل":"Actor","العملية":"Operation","التفاصيل":"Details",
 "السوق":"Market","كل الفئات":"All categories","العروض":"Deals","محلات جديدة":"New stores","اعمل معنا":"Work with us","سجّل محلك":"Register your store","شروط البائع":"Seller terms","عمولات ورسوم":"Commissions & fees","المساعدة":"Help","كيف تطلب؟":"How to order?","الإرجاع والشكاوى":"Returns & complaints","اتصل بنا":"Contact us","© 2026 عندك — Andek. نسخة تجريبية أولى (بيانات عرض تجريبية).":"© 2026 Andek. First demo version (sample display data).",
@@ -2067,7 +2362,7 @@ fr: {
 "خدمات عندك":"Services Andek","منصة واحدة لكل شيء — مستوحاة من كبرى منصات التوصيل":"Une seule plateforme pour tout — inspirée des grandes plateformes de livraison","سوق عندك":"Marché Andek","بضائع كل محلات حيّك، مرتبة من الأقرب":"Les produits de tous les magasins du quartier, du plus proche au plus loin","المخابز والحلويات":"Boulangeries & pâtisseries","خبز وحلويات طازجة قريبة منك":"Pain et pâtisseries frais près de chez vous","الصيدلية":"Pharmacie","دواء ومستلزمات صحية بسرعة":"Médicaments et produits de santé, rapidement","عندك للأعمال":"Andek Entreprises","توصيل ونقل لفريقك — فوترة واحدة":"Livraison et transport pour votre équipe — une seule facture","وكيل عندك":"Agent Andek","اشحن محافظ الزبائن من محلك واربح":"Rechargez les portefeuilles des clients depuis votre magasin et gagnez",
 "فئات السوق":"Catégories du marché","كل فئات محلات الحي، من الغذائية إلى قطع الغيار":"Toutes les catégories du quartier, de l'épicerie aux pièces auto","أقرب المحلات إليك":"Magasins les plus proches","مرتبة حسب المسافة من موقعك":"Triés par distance depuis votre position","كل المتاجر ←":"Tous les magasins ←","منتجات قريبة منك":"Produits près de vous","من محلات حيّك — اطلبها وتوصلك، أو روح اشريها بنفسك":"Des magasins de votre quartier — commandez en livraison, ou allez les acheter vous-même","نطاق البحث:":"Rayon de recherche :","كل المسافات":"Toutes distances","↕ الأقرب إليّ":"↕ Le plus proche","الأرخص":"Le moins cher","الأعلى تقييماً":"Les mieux notés","المفضلة فقط":"Favoris seulement","إخفاء غير المتوفر":"Masquer les ruptures","مفتوح الآن فقط":"Ouverts maintenant","حيّ الإطلاق فقط":"Quartier pilote seulement","عرض الخريطة":"Afficher la carte","عروض اليوم":"Offres du jour","تخفيضات حقيقية من محلات قريبة منك":"De vraies réductions dans les magasins proches","شفتها مؤخراً":"Vus récemment","منتجات تصفحتها من قبل":"Produits que vous avez consultés",
 "تغطيتنا":"Notre couverture","عندك يعمل في جميع ولايات الوطن":"Andek couvre toutes les wilayas du pays","أسئلة شائعة":"Questions fréquentes","والدعم متوفر 7/7 على support@andek.dz":"Assistance 7j/7 sur support@andek.dz","كيف يصلني طلبي؟":"Comment ma commande arrive-t-elle ?","كيف يتم الدفع؟":"Comment payer ?","كيف أصبح موصّلاً؟":"Comment devenir livreur ?","لديّ محل، كيف أبيع عبر «عندك»؟":"J'ai un magasin — comment vendre sur Andek ?","راك موصّل توصيل؟ الشغل يوصلك أنت الأول":"Vous êtes livreur ? Le travail vient à vous en premier","سجّل كموصّل ←":"Inscrivez-vous comme livreur ←","كل المتاجر المسجلة — الأقرب أولاً":"Tous les magasins inscrits — le plus proche d'abord","الأرخص توصيلاً":"Livraison la moins chère","لا توجد متاجر في هذه الفئة بعد.":"Aucun magasin dans cette catégorie pour le moment.","→ رجوع للمتاجر":"→ Retour aux magasins",
-"القوانين والأنظمة":"Lois et règlements","شروط الاستخدام":"Conditions d'utilisation","سياسة الخصوصية وحماية البيانات":"Politique de confidentialité et de protection des données","ضوابط البائعين والمحلات":"Règles des vendeurs et magasins","ميثاق سلوك الموصّلين":"Charte de conduite des livreurs","سياسة الدفع عند الاستلام ومحفظة عندك كاش":"Politique de paiement à la livraison et portefeuille Andek Cash","سياسة الإرجاع والتعويض":"Politique de retour et d'indemnisation","الدعم وتقديم الشكاوى ومتابعة النزاعات":"Assistance, réclamations et suivi des litiges","تقديم شكوى":"Déposer une réclamation","الإبلاغ عن مشكلة":"Signaler un problème","إلغاء الطلب":"Annuler la commande","تأكيد الإلغاء":"Confirmer l'annulation","الشكاوى ومتابعة النزاعات":"Réclamations et suivi des litiges","واردة":"Reçue","بانتظار رد الطرف الآخر":"En attente de la réponse de l'autre partie","محلولة":"Résolue","مغلقة":"Clôturée","تأخر التوصيل":"Retard de livraison","نقص أو تلف أو عدم مطابقة المنتج":"Produit manquant, endommagé ou non conforme","خلاف على السعر أو الفاتورة":"Litige sur le prix ou la facture","سلوك الموصّل أو البائع":"Comportement du livreur ou du vendeur","مشكلة في الدفع أو المحفظة":"Problème de paiement ou de portefeuille","أخرى":"Autre","بدون طلب محدد":"Sans commande précise","أُلغي الطلب من قبل المشتري":"Annulée par l'acheteur","فئة الشكوى":"Catégorie de réclamation","وصف المشكلة":"Description du problème","الطلب المرتبط":"Commande concernée","إرسال الشكوى":"Envoyer la réclamation","حالة الشكوى":"Statut de la réclamation","فضاء البائع — محلي التجاري":"Espace vendeur — mon magasin","فضاء الموصّل — فرص العمل":"Espace livreur — opportunités d'emploi","ما الذي تبحث عنه؟":"Que recherchez-vous ?","كيف يتم الدفع؟":"Comment payer ?","كيف يصلني طلبي؟":"Comment ma commande arrive-t-elle ?","تصفّح بضائع المحلات القريبة منك، أو اطلبها لتصلك مع أقرب موصّل. مواد غذائية، خضروات، صيدلية، إلكترونيات… جميع الفئات، من حيّك مباشرة.":"Parcourez les produits des magasins près de chez vous, ou commandez-les livrés par le livreur le plus proche. Épicerie, légumes, pharmacie, électronique… toutes les catégories, directement de votre quartier.","يتم الدفع عند الاستلام نقداً أو ببطاقة CIB أو الذهبية أو عبر BaridiMob، أو مسبقاً من محفظة «عندك كاش»، مع استرداد نقدي بنسبة 2% على كل طلب يُدفع منها.":"Payez à la livraison en espèces, par carte CIB ou Edahabia, ou via BaridiMob — ou à l'avance depuis votre portefeuille Andek Cash, avec 2 % de cashback sur chaque commande payée avec.","عند تأكيد الطلب، يحضّره المحل ويُرسَل الإشعار إلى أقرب موصّل متاح. يقبل الموصّل الطلب ويستلمه ويوصّله إلى باب منزلك، ويمكنك متابعة كل خطوة في «طلباتي» ومشاركة التتبع مع من تريد.":"Une fois la commande confirmée, le magasin la prépare et le livreur disponible le plus proche est notifié. Il l'accepte, la récupère et la livre à votre porte ; suivez chaque étape dans Mes commandes et partagez le suivi avec qui vous voulez.","تم تسليم طلبك بنجاح":"Votre commande a été livrée avec succès","فرص عمل للموصّلين — يُرسَل الإشعار إلى الأقرب":"Emplois livreurs — le plus proche est notifié","ادفع طلباتك منها واحصل على استرداد نقدي بنسبة 2% على كل طلب — يُشحَن الرصيد عبر CIB / الذهبية / BaridiMob أو لدى وكيل عندك":"Payez vos commandes avec et recevez 2 % de cashback sur chaque commande — recharge via CIB / Edahabia / BaridiMob ou chez un agent Andek","لا توجد لديك طلبات بعد. ابدأ طلبك الأول من السوق":"Vous n'avez aucune commande. Passez votre première commande depuis le marché","انسخ وادعُ أصدقاءك":"Copier et inviter des amis","لا توجد رسائل بعد — اكتب أول رسالة لتنسيق الاستلام":"Aucun message — écrivez le premier message pour coordonner la réception","شكراً لك! نُشر رأيك بنجاح":"Merci ! Votre avis a été publié","بإتمام هذا الطلب، أنت توافق على":"En finalisant cette commande, vous acceptez les","بما فيها سياسة الإلغاء والإرجاع والتعويض.":"y compris la politique d'annulation, de retour et d'indemnisation.","كيف أصبح موصّلاً؟":"Comment devenir livreur ?","لديّ محل، كيف أبيع عبر «عندك»؟":"J'ai un magasin — comment vendre sur Andek ?","ما رأيك؟ الجودة، السعر، التوصيل…":"Votre avis ? Qualité, prix, livraison…","ما الذي يميّز محلك؟":"Qu'est-ce qui distingue votre magasin ?","عندك يعمل في جميع ولايات الوطن":"Andek couvre toutes les wilayas du pays","سجّل في «فضاء الموصّل» وارفع وثيقتك (بطاقة هوية أو رخصة قيادة) — يراجعها فريقنا، وبعد الاعتماد فعّل حالتك «متاح» لتصلك الطلبات القريبة منك بالإشعارات، ويأخذ الطلبَ الموصّلُ الأقرب إلى المحل. مداخيلك أسبوعية، والإكراميات تؤول إليك بنسبة 100%.":"Inscrivez-vous dans l'Espace livreur et téléversez votre document (carte d'identité ou permis de conduire) — notre équipe l'examine, puis passez en mode Disponible pour recevoir les commandes proches par notification ; le livreur le plus proche du magasin prend la commande. Vos revenus sont hebdomadaires et les pourboires vous reviennent à 100 %.","نقل وتوصيل لفريقك بلوحة متابعة واحدة وفوترة مركزية وتقارير مفصلة — تدفع فقط مقابل ما تستعمله، دون اشتراكات ولا رسوم خفية، والدعم متوفر على مدار الأسبوع.":"Transport et livraison pour votre équipe avec un seul tableau de suivi, une facturation centralisée et des rapports détaillés — payez uniquement ce que vous utilisez, sans abonnement ni frais cachés, assistance 7 j/7.","أرسل هذا النص إلى من تريد ودعهم يتابعون طلبك — كما في المنصات الكبرى:":"Envoyez ce texte à qui vous voulez et laissez-les suivre votre commande — comme sur les grandes plateformes :","ما الذي تحتاجه؟":"De quoi avez-vous besoin ?","أولاً: شروط الاستخدام":"1. Conditions d'utilisation","ثانياً: سياسة الخصوصية وحماية البيانات":"2. Politique de confidentialité et de protection des données","ثالثاً: ضوابط البائعين والمحلات":"3. Règles des vendeurs et magasins","رابعاً: ميثاق سلوك الموصّلين":"4. Charte de conduite des livreurs","خامساً: سياسة الدفع عند الاستلام ومحفظة «عندك كاش»":"5. Paiement à la livraison et portefeuille « Andek Cash »","سادساً: سياسة الإلغاء والإرجاع والتعويض":"6. Politique d'annulation, de retour et d'indemnisation","محتويات السلة":"Contenu du panier","إتمام الطلب":"Finaliser la commande","معلومات التوصيل — يُرسَل الطلب إلى المحل، ويُشعَر أقرب موصّل":"Infos de livraison — la commande va au magasin, le livreur le plus proche est notifié","الاسم الكامل":"Nom complet","رقم الهاتف":"Numéro de téléphone","طريقة الاستلام":"Mode de réception","توصيل للمنزل":"Livraison à domicile","استلام من المحل":"Retrait au magasin","يوصّل الموصّل طلبك إلى باب منزلك — الرسوم حسب المسافة":"Le livreur vient jusqu'à votre porte — frais selon la distance","استلام مباشر من محل الحي":"Retrait direct au magasin du quartier","مجاني — دون رسوم توصيل ودون انتظار موصّل":"Gratuit — sans frais de livraison ni attente de livreur","الدفع":"Paiement","عند الاستلام — نقداً":"À la livraison — espèces","عند الاستلام — CIB":"À la livraison — carte CIB","عند الاستلام — الذهبية":"À la livraison — Edahabia","عند الاستلام — BaridiMob":"À la livraison — BaridiMob","عندك كاش — من محفظتي":"Andek Cash — depuis mon portefeuille","موعد التوصيل":"Horaire de livraison","في أقرب وقت":"Au plus vite","اليوم بين 17:00 و19:00":"Aujourd'hui 17h00–19h00","اليوم بين 19:00 و21:00":"Aujourd'hui 19h00–21h00","غداً صباحاً 9:00–12:00":"Demain matin 9h00–12h00","إكرامية الموصّل (تؤول إليه كاملة بنسبة 100%)":"Pourboire du livreur (100% pour lui)","بدون إكرامية":"Sans pourboire","هذا الطلب هدية لشخص آخر — اطلب لأحبّتك أينما كانوا":"Cette commande est un cadeau — commandez pour vos proches où qu'ils soient","اسم المستلم":"Nom du destinataire","هاتف المستلم":"Téléphone du destinataire","العنوان بالتفصيل":"Adresse détaillée","ملاحظات للمحل أو الموصّل (اختياري)":"Notes pour le magasin ou le livreur (optionnel)","أكّد الطلب":"Confirmer la commande","تابع حالة طلبك خطوة بخطوة — من المحل حتى باب منزلك":"Suivez votre commande pas à pas — du magasin à votre porte",
+"القوانين والأنظمة":"Lois et règlements","شروط الاستخدام":"Conditions d'utilisation","سياسة الخصوصية وحماية البيانات":"Politique de confidentialité et de protection des données","ضوابط البائعين والمحلات":"Règles des vendeurs et magasins","ميثاق سلوك الموصّلين":"Charte de conduite des livreurs","سياسة الدفع عند الاستلام ومحفظة عندك كاش":"Politique de paiement à la livraison et portefeuille Andek Cash","سياسة الإرجاع والتعويض":"Politique de retour et d'indemnisation","الدعم وتقديم الشكاوى ومتابعة النزاعات":"Assistance, réclamations et suivi des litiges","تقديم شكوى":"Déposer une réclamation","الإبلاغ عن مشكلة":"Signaler un problème","إلغاء الطلب":"Annuler la commande","تأكيد الإلغاء":"Confirmer l'annulation","الشكاوى ومتابعة النزاعات":"Réclamations et suivi des litiges","واردة":"Reçue","بانتظار رد الطرف الآخر":"En attente de la réponse de l'autre partie","محلولة":"Résolue","مغلقة":"Clôturée","تأخر التوصيل":"Retard de livraison","نقص أو تلف أو عدم مطابقة المنتج":"Produit manquant, endommagé ou non conforme","خلاف على السعر أو الفاتورة":"Litige sur le prix ou la facture","سلوك الموصّل أو البائع":"Comportement du livreur ou du vendeur","مشكلة في الدفع أو المحفظة":"Problème de paiement ou de portefeuille","أخرى":"Autre","بدون طلب محدد":"Sans commande précise","أُلغي الطلب من قبل المشتري":"Annulée par l'acheteur","فئة الشكوى":"Catégorie de réclamation","وصف المشكلة":"Description du problème","الطلب المرتبط":"Commande concernée","إرسال الشكوى":"Envoyer la réclamation","حالة الشكوى":"Statut de la réclamation","فضاء البائع — محلي التجاري":"Espace vendeur — mon magasin","فضاء الموصّل — فرص العمل":"Espace livreur — opportunités d'emploi","ما الذي تبحث عنه؟":"Que recherchez-vous ?","كيف يتم الدفع؟":"Comment payer ?","كيف يصلني طلبي؟":"Comment ma commande arrive-t-elle ?","تصفّح بضائع المحلات القريبة منك، أو اطلبها لتصلك مع أقرب موصّل. مواد غذائية، خضروات، صيدلية، إلكترونيات… جميع الفئات، من حيّك مباشرة.":"Parcourez les produits des magasins près de chez vous, ou commandez-les livrés par le livreur le plus proche. Épicerie, légumes, pharmacie, électronique… toutes les catégories, directement de votre quartier.","يتم الدفع عند الاستلام نقداً أو ببطاقة CIB أو الذهبية أو عبر BaridiMob، أو مسبقاً من محفظة «عندك كاش»، مع استرداد نقدي بنسبة 2% على كل طلب يُدفع منها.":"Payez à la livraison en espèces, par carte CIB ou Edahabia, ou via BaridiMob — ou à l'avance depuis votre portefeuille Andek Cash, avec 2 % de cashback sur chaque commande payée avec.","عند تأكيد الطلب، يحضّره المحل ويُرسَل الإشعار إلى أقرب موصّل متاح. يقبل الموصّل الطلب ويستلمه ويوصّله إلى باب منزلك، ويمكنك متابعة كل خطوة في «طلباتي» ومشاركة التتبع مع من تريد.":"Une fois la commande confirmée, le magasin la prépare et le livreur disponible le plus proche est notifié. Il l'accepte, la récupère et la livre à votre porte ; suivez chaque étape dans Mes commandes et partagez le suivi avec qui vous voulez.","تم تسليم طلبك بنجاح":"Votre commande a été livrée avec succès","فرص عمل للموصّلين — يُرسَل الإشعار إلى الأقرب":"Emplois livreurs — le plus proche est notifié","ادفع طلباتك منها واحصل على استرداد نقدي بنسبة 2% على كل طلب — يُشحَن الرصيد عبر CIB / الذهبية / BaridiMob أو لدى وكيل عندك":"Payez vos commandes avec et recevez 2 % de cashback sur chaque commande — recharge via CIB / Edahabia / BaridiMob ou chez un agent Andek","لا توجد لديك طلبات بعد. ابدأ طلبك الأول من السوق":"Vous n'avez aucune commande. Passez votre première commande depuis le marché","انسخ وادعُ أصدقاءك":"Copier et inviter des amis","لا توجد رسائل بعد — اكتب أول رسالة لتنسيق الاستلام":"Aucun message — écrivez le premier message pour coordonner la réception","شكراً لك! نُشر رأيك بنجاح":"Merci ! Votre avis a été publié","بإتمام هذا الطلب، أنت توافق على":"En finalisant cette commande, vous acceptez les","بما فيها سياسة الإلغاء والإرجاع والتعويض.":"y compris la politique d'annulation, de retour et d'indemnisation.","كيف أصبح موصّلاً؟":"Comment devenir livreur ?","لديّ محل، كيف أبيع عبر «عندك»؟":"J'ai un magasin — comment vendre sur Andek ?","ما رأيك؟ الجودة، السعر، التوصيل…":"Votre avis ? Qualité, prix, livraison…","ما الذي يميّز محلك؟":"Qu'est-ce qui distingue votre magasin ?","عندك يعمل في جميع ولايات الوطن":"Andek couvre toutes les wilayas du pays","سجّل في «فضاء الموصّل» وارفع وثيقتك (بطاقة هوية أو رخصة قيادة) — يراجعها فريقنا، وبعد الاعتماد فعّل حالتك «متاح» لتصلك الطلبات القريبة منك بالإشعارات، ويأخذ الطلبَ الموصّلُ الأقرب إلى المحل. مداخيلك أسبوعية، والإكراميات تؤول إليك بنسبة 100%.":"Inscrivez-vous dans l'Espace livreur et téléversez votre document (carte d'identité ou permis de conduire) — notre équipe l'examine, puis passez en mode Disponible pour recevoir les commandes proches par notification ; le livreur le plus proche du magasin prend la commande. Vos revenus sont hebdomadaires et les pourboires vous reviennent à 100 %.","نقل وتوصيل لفريقك بلوحة متابعة واحدة وفوترة مركزية وتقارير مفصلة — تدفع فقط مقابل ما تستعمله، دون اشتراكات ولا رسوم خفية، والدعم متوفر على مدار الأسبوع.":"Transport et livraison pour votre équipe avec un seul tableau de suivi, une facturation centralisée et des rapports détaillés — payez uniquement ce que vous utilisez, sans abonnement ni frais cachés, assistance 7 j/7.","أرسل هذا النص إلى من تريد ودعهم يتابعون طلبك — كما في المنصات الكبرى:":"Envoyez ce texte à qui vous voulez et laissez-les suivre votre commande — comme sur les grandes plateformes :","ما الذي تحتاجه؟":"De quoi avez-vous besoin ?","أولاً: شروط الاستخدام":"1. Conditions d'utilisation","ثانياً: سياسة الخصوصية وحماية البيانات":"2. Politique de confidentialité et de protection des données","ثالثاً: ضوابط البائعين والمحلات":"3. Règles des vendeurs et magasins","رابعاً: ميثاق سلوك الموصّلين":"4. Charte de conduite des livreurs","خامساً: سياسة الدفع عند الاستلام ومحفظة «عندك كاش»":"5. Paiement à la livraison et portefeuille « Andek Cash »","سادساً: سياسة الإلغاء والإرجاع والتعويض":"6. Politique d'annulation, de retour et d'indemnisation","مركز المساعدة والتواصل":"Centre d'aide et de contact","قنوات التواصل المباشر":"Canaux de contact directs","اتصال هاتفي":"Appel téléphonique","واتساب الدعم":"WhatsApp assistance","البريد الإلكتروني":"E-mail","تتبع طلبك":"Suivre votre commande","رقم الطلب":"Numéro de commande","تتبع":"Suivre","أرسل رسالتك":"Envoyez votre message","موضوع الرسالة":"Objet du message","استفسار عام":"Demande générale","مشكلة تقنية":"Problème technique","اقتراح":"Suggestion","شراكة أعمال":"Partenariat commercial","رسالتك":"Votre message","إرسال الرسالة":"Envoyer le message","روابط سريعة":"Liens rapides","حسابي ودفتر العناوين":"Mon compte et carnet d'adresses","حفظ بياناتي":"Enregistrer mes informations","عناويني المحفوظة":"Mes adresses enregistrées","إضافة عنوان":"Ajouter une adresse","عنوان محفوظ":"Adresse enregistrée","إدخال يدوي / عنوان جديد":"Saisie manuelle / nouvelle adresse","رسائل التواصل":"Messages de contact","غير مقروءة":"non lus","تحديد كمقروءة":"Marquer comme lu","تحديد كغير مقروءة":"Marquer comme non lu","النسخ الاحتياطي وحماية البيانات":"Sauvegarde et protection des données","تصدير البيانات (JSON)":"Exporter les données (JSON)","استيراد البيانات":"Importer les données","اللقطات التلقائية":"Instantanés automatiques","استعادة":"Restaurer","كيف يعمل «عندك»؟":"Comment fonctionne Andek ?","اختر من محل قريب":"Choisissez un magasin proche","أكّد الطلب وادفع عند الاستلام":"Confirmez et payez à la livraison","الموصّل الأقرب يوصّل طلبك":"Le livreur le plus proche vous livre","دفع عند الاستلام 100%":"100 % paiement à la livraison","سياسة إرجاع وتعويض رسمية":"Politique officielle de retour et d'indemnisation","شكاوى برقم مرجعي ومتابعة نزاعات":"Réclamations numérotées et suivi des litiges","أسعار المحل نفسها — بلا زيادة":"Prix du magasin — sans majoration","دعم 7/7":"Assistance 7 j/7","واتساب المحل":"WhatsApp du magasin","بحث صوتي":"Recherche vocale","حذف":"Supprimer","محتويات السلة":"Contenu du panier","إتمام الطلب":"Finaliser la commande","معلومات التوصيل — يُرسَل الطلب إلى المحل، ويُشعَر أقرب موصّل":"Infos de livraison — la commande va au magasin, le livreur le plus proche est notifié","الاسم الكامل":"Nom complet","رقم الهاتف":"Numéro de téléphone","طريقة الاستلام":"Mode de réception","توصيل للمنزل":"Livraison à domicile","استلام من المحل":"Retrait au magasin","يوصّل الموصّل طلبك إلى باب منزلك — الرسوم حسب المسافة":"Le livreur vient jusqu'à votre porte — frais selon la distance","استلام مباشر من محل الحي":"Retrait direct au magasin du quartier","مجاني — دون رسوم توصيل ودون انتظار موصّل":"Gratuit — sans frais de livraison ni attente de livreur","الدفع":"Paiement","عند الاستلام — نقداً":"À la livraison — espèces","عند الاستلام — CIB":"À la livraison — carte CIB","عند الاستلام — الذهبية":"À la livraison — Edahabia","عند الاستلام — BaridiMob":"À la livraison — BaridiMob","عندك كاش — من محفظتي":"Andek Cash — depuis mon portefeuille","موعد التوصيل":"Horaire de livraison","في أقرب وقت":"Au plus vite","اليوم بين 17:00 و19:00":"Aujourd'hui 17h00–19h00","اليوم بين 19:00 و21:00":"Aujourd'hui 19h00–21h00","غداً صباحاً 9:00–12:00":"Demain matin 9h00–12h00","إكرامية الموصّل (تؤول إليه كاملة بنسبة 100%)":"Pourboire du livreur (100% pour lui)","بدون إكرامية":"Sans pourboire","هذا الطلب هدية لشخص آخر — اطلب لأحبّتك أينما كانوا":"Cette commande est un cadeau — commandez pour vos proches où qu'ils soient","اسم المستلم":"Nom du destinataire","هاتف المستلم":"Téléphone du destinataire","العنوان بالتفصيل":"Adresse détaillée","ملاحظات للمحل أو الموصّل (اختياري)":"Notes pour le magasin ou le livreur (optionnel)","أكّد الطلب":"Confirmer la commande","تابع حالة طلبك خطوة بخطوة — من المحل حتى باب منزلك":"Suivez votre commande pas à pas — du magasin à votre porte",
 "فضاء البائع":"Espace vendeur","سجّل محلك، اعرض بضاعتك في دقيقة، واستقبل الطلبات":"Inscrivez votre magasin, publiez vos produits en une minute, recevez des commandes","فضاء الموصّل":"Espace livreur","الشغل يوصلك حسب قربك — كل طلبية جديدة يروح إشعارها لأقرب موصّل متاح":"Le travail vient selon votre proximité — chaque commande notifie le livreur disponible le plus proche","كيف يعمل التوصيل؟":"Comment fonctionne la livraison ?",
 "كل عملية مسجّلة ولا تُمحى — الحذف لدينا أرشفة قابلة للاسترجاع، وليس محواً نهائياً":"Chaque opération est enregistrée et jamais effacée — supprimer ici veut dire archiver de façon récupérable","آخر العمليات المسجلة":"Dernières opérations enregistrées","سجلّ إلحاقي فقط (Append-Only): لا تعديل ولا حذف لأي سطر":"Journal en ajout seul (Append-Only) : aucune ligne modifiable ni supprimable","الوقت":"Heure","الفاعل":"Acteur","العملية":"Opération","التفاصيل":"Détails",
 "السوق":"Marché","كل الفئات":"Toutes catégories","العروض":"Offres","محلات جديدة":"Nouveaux magasins","اعمل معنا":"Travaillez avec nous","سجّل محلك":"Inscrivez votre magasin","شروط البائع":"Conditions vendeur","عمولات ورسوم":"Commissions & frais","المساعدة":"Aide","كيف تطلب؟":"Comment commander ?","الإرجاع والشكاوى":"Retours & réclamations","اتصل بنا":"Contactez-nous","© 2026 عندك — Andek. نسخة تجريبية أولى (بيانات عرض تجريبية).":"© 2026 Andek. Première version de démonstration (données d'exemple).",
