@@ -2,9 +2,9 @@
   "name": "عندك — Andek | سوق حيّك يوصلك",
   "short_name": "عندك",
   "description": "منصة جزائرية للسوق المحلي والتوصيل الفائق: منتجات محلات حيّك إلى باب دارك، والدفع عند الاستلام.",
-  "id": "https://salvadorhm10.github.io/andek/",
-  "start_url": "https://salvadorhm10.github.io/andek/",
-  "scope": "https://salvadorhm10.github.io/andek/",
+  "id": "https://andek-dz.github.io/",
+  "start_url": "https://andek-dz.github.io/",
+  "scope": "https://andek-dz.github.io/",
   "display": "standalone",
   "orientation": "portrait",
   "dir": "rtl",
@@ -18,8 +18,8 @@
     { "src": "icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
   ],
   "shortcuts": [
-    { "name": "طلباتي", "url": "https://salvadorhm10.github.io/andek/#orders" },
-    { "name": "تتبع طلب", "url": "https://salvadorhm10.github.io/andek/#support" },
-    { "name": "مركز المساعدة", "url": "https://salvadorhm10.github.io/andek/#support" }
+    { "name": "طلباتي", "url": "https://andek-dz.github.io/#orders" },
+    { "name": "تتبع طلب", "url": "https://andek-dz.github.io/#support" },
+    { "name": "مركز المساعدة", "url": "https://andek-dz.github.io/#support" }
   ]
 }

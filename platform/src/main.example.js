@@ -5,8 +5,10 @@ import { DataLayer } from "./data/DataLayer.js";
 import { DispatchEngine } from "./services/DispatchEngine.js";
 import { TrackingService } from "./services/TrackingService.js";
 
-const url = import.meta.env?.VITE_SUPABASE_URL || "";
-const anon = import.meta.env?.VITE_SUPABASE_ANON_KEY || "";
+import { SUPABASE_URL, SUPABASE_ANON_KEY, cloudConfigured } from "./config.js";
+
+const url = SUPABASE_URL || import.meta.env?.VITE_SUPABASE_URL || "";
+const anon = SUPABASE_ANON_KEY || import.meta.env?.VITE_SUPABASE_ANON_KEY || "";
 
 export async function bootAndek() {
   const data = await DataLayer.boot({
